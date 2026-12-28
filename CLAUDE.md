@@ -8,7 +8,9 @@ Guidance for working in this repository.
 rendered by Template Operator v2, that gives every opted-in `Tenant` its own
 Argo CD `AppProject`. It replaces `ExtensionsArgoCDReconciler` and the
 `Extensions` CRD. The README is the user documentation; `docs/` holds the
-requirements, design and decisions.
+requirements, design and decisions. [content/](content/) is the published user
+guide: [stakater/mto-docs](https://github.com/stakater/mto-docs) merges it into
+the MTO docs site. Update it when a change alters what users see.
 
 ## Status
 

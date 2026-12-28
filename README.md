@@ -12,6 +12,10 @@ CRD in [multi-tenant-operator][mto].
 > [docs/design.md](docs/design.md) and [docs/roadmap.md](docs/roadmap.md); the
 > decisions are in [docs/adr/](docs/adr/).
 
+[content/](content/) is the published user guide:
+[stakater/mto-docs](https://github.com/stakater/mto-docs) merges it into the MTO
+docs site. Update it when a change alters what users see.
+
 ## Contents
 
 - [What you get](#what-you-get)
