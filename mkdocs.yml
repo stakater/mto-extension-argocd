@@ -1,0 +1,21 @@
+# mto-docs merges content/ into the MTO docs site at build time
+# (stakater/mto-docs, merge.yaml). This nav sets the page order there.
+# Links to MTO pages are written relative to the merged path
+# <slug>/<folder>/<page>.md, for example ../../concepts/tenant.md.
+site_name: ArgoCD extension
+docs_dir: content
+nav:
+  - About:
+      - about/overview.md
+  - Installation:
+      - installation/installation.md
+  - Concepts:
+      - concepts/identity-and-impersonation.md
+      - concepts/security.md
+  - How-to Guides:
+      - how-to-guides/giving-a-tenant-an-appproject.md
+      - how-to-guides/applications.md
+      - how-to-guides/operating.md
+      - how-to-guides/migrating.md
+  - Reference:
+      - reference/reference.md
